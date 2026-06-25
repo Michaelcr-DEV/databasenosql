@@ -1,0 +1,11 @@
+{
+    "usuario": "Mike",
+    "contenido": "Hola a todos!!",
+    "fecha": "06/25/2026",
+    "numero_likes":52,
+    "comentarios":[
+        {"usuario":"Miguelon","mensaje":"Que tal amigo, como te va?."},
+        {"usuario":"Magdiel","mensaje":"Todo bien!!!!!!."},
+        {"usuario":"Joselyne","mensaje":"Disfrutando los días."}
+    ]
+}     

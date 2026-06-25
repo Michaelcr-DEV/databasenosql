@@ -1,0 +1,11 @@
+{
+    "usuario": "Antoine",
+    "contenido": "Buenos dias a todos",
+    "fecha": "06/24/2026",
+    "numero_likes":12,
+    "comentarios":[
+        {"usuario":"Jose","mensaje":"Buen día colega."},
+        {"usuario":"Luis","mensaje":"Ten un buen día bro."},
+        {"usuario":"Samuel","mensaje":"Gracias, saludos!."}
+    ]
+}

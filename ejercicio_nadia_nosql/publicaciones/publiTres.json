@@ -1,0 +1,11 @@
+{
+    "usuario": "José",
+    "contenido": "¡¡REMONTADA DE ECUADOOORR!! ¡¡GOOOOL DE ECUADOOORRR!!",
+    "fecha": "06/25/2026",
+    "numero_likes":12,
+    "comentarios":[
+        {"usuario":"Julieta","mensaje":"Enhorabuena!!"},
+        {"usuario":"Fabián","mensaje":"Felicidades!!!!!!!!!."},
+        {"usuario":"Antoine","mensaje":"Vamos por maaaaaas!!!!!!."}
+    ]
+}
